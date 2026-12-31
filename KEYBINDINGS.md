@@ -2,7 +2,6 @@
 | Key | Function |
 |-----|-----------|
 | **M4** | Power Attacks (Mouse Left Backward Button default) - configurable in BFCO MCM |
-| **F10** | dMenu |
 | **Shift + B** | Improved Camera |
 | **Shift + O** | OAR |
 | **Shift + Enter** | ENB |
@@ -17,7 +16,7 @@
 | **Left Alt** | Sprint |
 | **Left Ctrl** | Sneak (Hold) |
 | **Left Shift** | Walk (Hold) / Toggle Run |
-| **Shift + F2**| BFCO/SKSE MCM |
+| **F1**| BFCO/SKSE MCM |
 
 ## Controller Layout
 ![Controller Keybinds](https://raw.githubusercontent.com/ReSkyrimed-Project/ReSkyrimed/refs/heads/main/Images/Layout%20430.jpg)

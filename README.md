@@ -12,7 +12,7 @@
 ---
 
 ## Introduction
-ReSkyrimed is a Wabbajack modlist built for immersion-focused gameplay, offering a bit of everything while emphasizing small details to create a modern RPG-like experience where you can just play Skyrim without worrying about anything else. Consistency is key. Every important location is designed to feel distinct and memorable, with its own atmosphere. Combat has also been modernized while still feeling like it belongs in Skyrim. It’s optimized for good FPS and meant to be played with very few UI elements, revealing information only when needed.\
+ReSkyrimed is a Wabbajack modlist built for immersion-focused gameplay, offering a bit of everything while emphasizing small details to create a modern RPG-like experience. Consistency is key, every important location is designed to feel distinct and memorable, with its own atmosphere. Combat has also been modernized while still feeling like it belongs in Skyrim. It’s optimized for good FPS.\
 It draws inspiration from Skyblivion and the Oblivion Remaster to keep the world cohesive and unmistakably Skyrim.
 
 ## System Requirements
@@ -40,7 +40,7 @@ It draws inspiration from Skyblivion and the Oblivion Remaster to keep the world
 
 ## Pre-Installation Requirements
 > [!WARNING]
-> You must update Skyrim Special Edition to the latest version (1.6.1170). Anniversary Edition upgrade is required. 
+> You must update Skyrim Special Edition to the latest version (1.7.104). Anniversary Edition upgrade is required. 
 
 ### Nexus Download
 Consider getting [Nexus](https://www.nexusmods.com) Mods Premium, it lets Wabbajack auto-download files, which makes setup much faster. Without it, you’ll be clicking every mod’s download button by hand.
