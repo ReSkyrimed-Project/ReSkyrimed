@@ -2,7 +2,7 @@
 <p align="center">
   <a href="#/">Read Me</a> |
   <!-- <a href="#/GUIDE">Gameplay Guide</a> | -->
-  <a href="https://github.com/ReSkyrimed-Project/ReSkyrimed/blob/main/KEYBINDINGS.md">Keybindings</a> |
+  <a href="https://reskyrimed-project.github.io/ReSkyrimed/#/KEYBINDINGS">Keybindings</a> |
   <a href="https://www.nexusmods.com/skyrimspecialedition/mods/207101" target="_blank">Nexus</a> |
   <a href="https://discord.gg/8vm8HgJ2hc" target="_blank">Discord</a> |
   <a href="https://loadorderlibrary.com/lists/reskyrimed" target="_blank">Load Order</a>
