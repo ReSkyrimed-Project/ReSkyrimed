@@ -10,7 +10,7 @@
 | **C** | Hide Compass |
 | **Backspace** | IED |
 | **Z** | Shout |
-| **Caps Lock** | Wheeler |
+| **Caps Lock** | Wheeler/Orbit Menu |
 | **Shift** | Sprint |
 | **Right Ctrl** | Photo Mode |
 | **Left Alt** | Sprint |
