@@ -19,7 +19,7 @@
 | **F1**| BFCO/SKSE MCM |
 
 ## Controller Layout
-![Controller Keybinds](https://raw.githubusercontent.com/ReSkyrimed-Project/ReSkyrimed/refs/heads/main/Images/Layout%20430.jpg)
+![Controller Keybinds](https://raw.githubusercontent.com/ReSkyrimed-Project/ReSkyrimed/refs/heads/main/Images/Layout%20428.jpg)
 Thanks to [ROYGBIVx420!](https://www.nexusmods.com/profile/ROYGBIVx420) for taking the time to create these epic layouts!
 
 ## Skyrim
