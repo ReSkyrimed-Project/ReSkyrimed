@@ -22,24 +22,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/ReSkyrimed-Project/ReSkyrimed/main/Images/bannerupdated.webp",
       "readme": "https://reskyrimed-project.github.io/ReSkyrimed",
-      "download": "https://authored-files.wabbajack.org/ReSkyrimed1.0.wabbajack_8aadf009-dcc6-4430-9411-973ceae280ef",
+      "download": "https://authored-files.wabbajack.org/ReSkyrimed1.0.wabbajack_7ca0075f-afcd-473e-b383-5f6da0c920b1",
       "machineURL": "ReSkyrimedProject",
       "discordURL": "https://discord.gg/8vm8HgJ2hc",
       "websiteURL": "",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "34eQ7M03CdQ=",
-      "Size": 6461422534,
-      "NumberOfArchives": 1665,
-      "SizeOfArchives": 134623677579,
-      "NumberOfInstalledFiles": 190332,
-      "SizeOfInstalledFiles": 172034107144,
-      "TotalSize": 306657784723
+      "Hash": "YXdj7ziETOY=",
+      "Size": 6461377296,
+      "NumberOfArchives": 1667,
+      "SizeOfArchives": 134774521251,
+      "NumberOfInstalledFiles": 190433,
+      "SizeOfInstalledFiles": 172234098852,
+      "TotalSize": 307008620103
     },
     "version": "1.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2027-01-01T00:00:20.9474601Z",
+    "dateUpdated": "2027-01-02T10:52:18.6160834Z",
     "repositoryName": ""
   }
 ]
